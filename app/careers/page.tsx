@@ -24,7 +24,7 @@ export default function CareersPage() {
           
           <div className="lg:col-span-8 bg-white border border-zinc-200 rounded-sm p-6 md:p-10 shadow-xs space-y-8">
             <div>
-              <span className="font-mono text-[9px] uppercase tracking-widest text-amber-600 block">Talent Acquisition Desk</span>
+              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">Talent Acquisition Desk</span>
               <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
                 {page.h1}
               </h1>
@@ -63,7 +63,7 @@ export default function CareersPage() {
 
           <div className="lg:col-span-4 space-y-6">
             <div className="bg-zinc-900 text-white rounded-sm border border-zinc-800 p-6">
-              <span className="font-mono text-[9px] uppercase tracking-widest text-amber-500 block">EQUAL WORK</span>
+              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-400 block">EQUAL WORK</span>
               <h3 className="font-sans text-base font-bold text-zinc-100 mt-1 mb-4">Enterprise Compensation</h3>
               <p className="text-xs text-zinc-400 leading-relaxed">
                 We offer competitive base salaries, complete healthcare, travel credits, and performance bonuses.

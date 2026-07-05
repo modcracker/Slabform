@@ -91,7 +91,7 @@ export default async function ServiceDetailPage({ params }: Props) {
           {/* Main content panel */}
           <div className="lg:col-span-8 bg-white border border-zinc-200 rounded-sm p-6 md:p-10 shadow-xs space-y-8">
             <div>
-              <span className="font-mono text-[9px] uppercase tracking-widest text-amber-600 block">Slabform Specialist Operations</span>
+              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">Slabform Specialist Operations</span>
               <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
                 {page.h1}
               </h1>
@@ -116,7 +116,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                     <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 bg-zinc-50/50 p-4 rounded-sm border border-zinc-150">
                       {section.list.map((item, idy) => (
                         <li key={idy} className="flex items-start text-xs text-zinc-600">
-                          <CheckCircle className="h-4 w-4 text-amber-500 shrink-0 mr-2 mt-0.5" />
+                          <CheckCircle className="h-4 w-4 text-zinc-500 shrink-0 mr-2 mt-0.5" />
                           <span>{item}</span>
                         </li>
                       ))}
@@ -160,13 +160,13 @@ export default async function ServiceDetailPage({ params }: Props) {
             
             {/* Why Slabform service */}
             <div className="bg-zinc-900 text-white rounded-sm border border-zinc-800 p-6">
-              <span className="font-mono text-[9px] uppercase tracking-widest text-amber-500 block">Operating Standards</span>
+              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-400 block">Operating Standards</span>
               <h3 className="font-sans text-base font-bold text-zinc-100 mt-1 mb-4">Engineering Standards</h3>
               <p className="text-xs text-zinc-400 leading-relaxed mb-4">
                 We design shoring spacing patterns strictly based on structural calculations of dead and live loads.
                 All calculations align with OSHA part 1926 Subpart Q guidelines.
               </p>
-              <Link href="/about/our-engineering-standards" className="text-xs font-bold text-amber-500 hover:text-amber-400 underline">
+              <Link href="/about/our-engineering-standards" className="text-xs font-bold text-zinc-300 hover:text-zinc-400 underline">
                 View Engineering Guidelines &rarr;
               </Link>
             </div>
@@ -176,13 +176,13 @@ export default async function ServiceDetailPage({ params }: Props) {
               <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-400 block mb-2">Related Services</span>
               <h4 className="font-sans text-xs font-bold text-zinc-900 mb-3">Other Specialist Services</h4>
               <div className="flex flex-col space-y-2">
-                <Link href="/services/formwork-rental" className="text-xs text-zinc-600 hover:text-amber-600 underline">
+                <Link href="/services/formwork-rental" className="text-xs text-zinc-600 hover:text-zinc-900 underline">
                   Formwork Fleet Rentals
                 </Link>
-                <Link href="/services/engineering-and-pour-design" className="text-xs text-zinc-600 hover:text-amber-600 underline">
+                <Link href="/services/engineering-and-pour-design" className="text-xs text-zinc-600 hover:text-zinc-900 underline">
                   Shoring Calculation modeling
                 </Link>
-                <Link href="/services/onsite-installation-support" className="text-xs text-zinc-600 hover:text-amber-600 underline">
+                <Link href="/services/onsite-installation-support" className="text-xs text-zinc-600 hover:text-zinc-900 underline">
                   Onsite Field Inspections
                 </Link>
               </div>

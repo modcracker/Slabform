@@ -3,6 +3,7 @@ import { Metadata } from 'next';
 import { PAGES_DB } from '@/lib/content-db';
 import MathGateEmailReveal from '@/components/MathGateEmailReveal';
 import FAQAccordion from '@/components/FAQAccordion';
+import { SlabformBlueprint } from '@/components/Logo';
 
 export const metadata: Metadata = {
   title: 'FAQ - Slab Formwork & Shoring Engineering Answers | Slabform',
@@ -58,17 +59,21 @@ export default function FAQPage() {
   };
 
   return (
-    <div className="bg-zinc-50 py-12 md:py-20">
+    <div className="bg-zinc-50 py-12 md:py-20 relative overflow-hidden">
+      {/* Brand Blueprint Watermarks */}
+      <SlabformBlueprint className="absolute -left-16 top-10 w-[450px] h-[450px] opacity-[0.015] text-zinc-900 pointer-events-none z-0 -rotate-12" />
+      <SlabformBlueprint className="absolute -right-20 bottom-10 w-[500px] h-[500px] opacity-[0.02] text-zinc-900 pointer-events-none z-0 rotate-12" />
+
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-12">
+      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-12 relative z-10">
         
         {/* Intro */}
         <div className="text-center space-y-3">
-          <span className="font-mono text-[9px] uppercase tracking-widest text-amber-600 block">Technical Support</span>
+          <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">Technical Support</span>
           <h1 className="font-sans text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
             Frequently Asked Engineering Questions
           </h1>

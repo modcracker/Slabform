@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, BookOpen, FileText, CheckSquare, BarChart, Clock, AlertOctagon, ShieldAlert, Calculator } from 'lucide-react';
 import { PAGES_DB } from '@/lib/content-db';
 
@@ -96,7 +97,7 @@ export default function ResourcesHubPage() {
         {/* Intro */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white border border-zinc-200 p-6 md:p-8 rounded-sm shadow-xs mb-8">
           <div className="lg:col-span-8 space-y-3">
-            <span className="font-mono text-[9px] uppercase tracking-widest text-amber-600 block">Slabform technical library</span>
+            <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">Slabform technical library</span>
             <h1 className="text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
               {page.h1}
             </h1>
@@ -105,13 +106,15 @@ export default function ResourcesHubPage() {
             </p>
           </div>
           <div className="lg:col-span-4 rounded-sm overflow-hidden border border-zinc-200 bg-zinc-50 relative h-44">
-            <img
+            <Image
               src="/safety_inspection.jpg"
               alt="Concrete supervisor with laser align tool inspecting horizontal leveling metrics on slabform framing"
               referrerPolicy="no-referrer"
+              fill
+              sizes="(max-width: 768px) 100vw, 33vw"
               className="w-full h-full object-cover"
             />
-            <div className="absolute top-2 right-2 bg-amber-500 text-zinc-950 font-mono font-bold text-[8px] tracking-wide px-2 py-0.5 rounded-xs uppercase">
+            <div className="absolute top-2 right-2 bg-zinc-200 text-zinc-900 font-mono font-bold text-[8px] tracking-wide px-2 py-0.5 border border-zinc-350 rounded-xs uppercase z-10">
               Field Certified
             </div>
           </div>
@@ -132,7 +135,7 @@ export default function ResourcesHubPage() {
                   className="rounded-sm border border-zinc-200 bg-white p-6 hover:shadow-md transition-all flex flex-col justify-between"
                 >
                   <div>
-                    <div className="flex h-10 w-10 items-center justify-center rounded-sm bg-zinc-900 text-amber-500">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-sm bg-zinc-100 border border-zinc-200 text-zinc-600">
                       <Icon className="h-5 w-5" />
                     </div>
                     <h3 className="mt-4 font-sans text-base font-bold text-zinc-900">
@@ -145,7 +148,7 @@ export default function ResourcesHubPage() {
                   <div className="mt-6">
                     <Link
                       href={`/resources/${item.slug}`}
-                      className="inline-flex items-center text-xs font-bold text-zinc-900 hover:text-amber-600 uppercase tracking-wider"
+                      className="inline-flex items-center text-xs font-bold text-zinc-900 hover:text-zinc-600 uppercase tracking-wider"
                     >
                       Read full study guide &rarr;
                     </Link>
@@ -158,7 +161,7 @@ export default function ResourcesHubPage() {
 
         {/* Section 2: Decision Comparisons */}
         <div className="space-y-6 bg-zinc-900 text-white p-6 md:p-10 rounded-sm">
-          <h2 className="font-mono text-[10px] uppercase tracking-widest font-bold text-amber-500 border-b border-zinc-800 pb-2">
+          <h2 className="font-mono text-[10px] uppercase tracking-widest font-bold text-zinc-400 border-b border-zinc-800 pb-2">
             02 / Decision Guides & Material Comparisons
           </h2>
 
@@ -179,7 +182,7 @@ export default function ResourcesHubPage() {
                 <div className="mt-6">
                   <Link
                     href={item.href}
-                    className="inline-flex items-center text-xs font-bold text-amber-500 hover:text-amber-400 uppercase tracking-wider"
+                    className="inline-flex items-center text-xs font-bold text-zinc-300 hover:text-zinc-400 uppercase tracking-wider"
                   >
                     Launch analytical comparison &rarr;
                   </Link>

@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu, X, ArrowRight, Hammer, HardHat, FileText, ShieldAlert, Award } from 'lucide-react';
+import Logo from '@/components/Logo';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -68,19 +69,7 @@ export default function Header() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo and Brand */}
         <div className="flex items-center">
-          <Link href="/" className="flex items-center space-x-2.5">
-            <span className="flex h-9 w-9 items-center justify-center rounded-sm bg-zinc-900 font-mono text-lg font-bold text-amber-500">
-              SF
-            </span>
-            <div className="flex flex-col">
-              <span className="font-sans text-xl font-bold tracking-tight text-zinc-900">
-                SLABFORM
-              </span>
-              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500">
-                Slab Specialists
-              </span>
-            </div>
-          </Link>
+          <Logo />
         </div>
 
         {/* Desktop Navigation */}
@@ -88,8 +77,8 @@ export default function Header() {
           {/* Products Dropdown */}
           <div className="group relative">
             <button
-              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-amber-600 ${
-                isActive('/products') ? 'text-amber-500 border-b-2 border-amber-500' : 'text-zinc-600'
+              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-zinc-500 ${
+                isActive('/products') ? 'text-zinc-900 border-b-2 border-zinc-500' : 'text-zinc-600'
               }`}
             >
               <span>Products</span>
@@ -100,7 +89,7 @@ export default function Header() {
                   key={link.href}
                   href={link.href}
                   className={`block px-4 py-2 text-xs rounded-xs hover:bg-zinc-50 hover:text-zinc-900 ${
-                    pathname === link.href ? 'text-amber-500 font-medium' : 'text-zinc-600'
+                    pathname === link.href ? 'text-zinc-900 font-medium' : 'text-zinc-600'
                   }`}
                 >
                   {link.name}
@@ -112,8 +101,8 @@ export default function Header() {
           {/* Services Dropdown */}
           <div className="group relative">
             <button
-              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-amber-600 ${
-                isActive('/services') ? 'text-amber-500 border-b-2 border-amber-500' : 'text-zinc-600'
+              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-zinc-500 ${
+                isActive('/services') ? 'text-zinc-900 border-b-2 border-zinc-500' : 'text-zinc-600'
               }`}
             >
               <span>Services</span>
@@ -124,7 +113,7 @@ export default function Header() {
                   key={link.href}
                   href={link.href}
                   className={`block px-4 py-2 text-xs rounded-xs hover:bg-zinc-50 hover:text-zinc-900 ${
-                    pathname === link.href ? 'text-amber-500 font-medium' : 'text-zinc-600'
+                    pathname === link.href ? 'text-zinc-900 font-medium' : 'text-zinc-600'
                   }`}
                 >
                   {link.name}
@@ -136,8 +125,8 @@ export default function Header() {
           {/* Use Cases Dropdown */}
           <div className="group relative">
             <button
-              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-amber-600 ${
-                isActive('/use-cases') ? 'text-amber-500 border-b-2 border-amber-500' : 'text-zinc-600'
+              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-zinc-500 ${
+                isActive('/use-cases') ? 'text-zinc-900 border-b-2 border-zinc-500' : 'text-zinc-600'
               }`}
             >
               <span>Use Cases</span>
@@ -148,7 +137,7 @@ export default function Header() {
                   key={link.href}
                   href={link.href}
                   className={`block px-4 py-2 text-xs rounded-xs hover:bg-zinc-50 hover:text-zinc-900 ${
-                    pathname === link.href ? 'text-amber-500 font-medium' : 'text-zinc-600'
+                    pathname === link.href ? 'text-zinc-900 font-medium' : 'text-zinc-600'
                   }`}
                 >
                   {link.name}
@@ -160,8 +149,8 @@ export default function Header() {
           {/* Resources Dropdown */}
           <div className="group relative">
             <button
-              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-amber-600 ${
-                isActive('/resources') ? 'text-amber-500 border-b-2 border-amber-500' : 'text-zinc-600'
+              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-zinc-500 ${
+                isActive('/resources') ? 'text-zinc-900 border-b-2 border-zinc-500' : 'text-zinc-600'
               }`}
             >
               <span>Resources</span>
@@ -172,7 +161,7 @@ export default function Header() {
                   key={link.href}
                   href={link.href}
                   className={`block px-4 py-2 text-xs rounded-xs hover:bg-zinc-50 hover:text-zinc-900 ${
-                    pathname === link.href ? 'text-amber-500 font-medium' : 'text-zinc-600'
+                    pathname === link.href ? 'text-zinc-900 font-medium' : 'text-zinc-600'
                   }`}
                 >
                   {link.name}
@@ -184,8 +173,8 @@ export default function Header() {
           {/* About Dropdown */}
           <div className="group relative">
             <button
-              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-amber-600 ${
-                isActive('/about') ? 'text-amber-500 border-b-2 border-amber-500' : 'text-zinc-600'
+              className={`flex items-center space-x-1 py-5 text-sm font-medium transition-colors hover:text-zinc-500 ${
+                isActive('/about') ? 'text-zinc-900 border-b-2 border-zinc-500' : 'text-zinc-600'
               }`}
             >
               <span>Company</span>
@@ -196,7 +185,7 @@ export default function Header() {
                   key={link.href}
                   href={link.href}
                   className={`block px-4 py-2 text-xs rounded-xs hover:bg-zinc-50 hover:text-zinc-900 ${
-                    pathname === link.href ? 'text-amber-500 font-medium' : 'text-zinc-600'
+                    pathname === link.href ? 'text-zinc-900 font-medium' : 'text-zinc-600'
                   }`}
                 >
                   {link.name}
@@ -207,8 +196,8 @@ export default function Header() {
 
           <Link
             href="/coverage-area"
-            className={`py-5 text-sm font-medium transition-colors hover:text-amber-600 ${
-              isActive('/coverage-area') ? 'text-amber-500 border-b-2 border-amber-500' : 'text-zinc-600'
+            className={`py-5 text-sm font-medium transition-colors hover:text-zinc-500 ${
+              isActive('/coverage-area') ? 'text-zinc-900 border-b-2 border-zinc-500' : 'text-zinc-600'
             }`}
           >
             Coverage
@@ -219,7 +208,7 @@ export default function Header() {
         <div className="flex items-center space-x-4">
           <Link
             href="/get-a-quote"
-            className="hidden items-center justify-center rounded-sm bg-zinc-900 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-amber-500 transition-all hover:bg-zinc-800 md:inline-flex"
+            className="hidden items-center justify-center rounded-sm bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-300 hover:from-zinc-100 hover:to-zinc-200 border border-zinc-350 shadow-xs text-zinc-950 px-4 py-2 text-xs font-semibold uppercase tracking-wider transition-all md:inline-flex font-bold"
           >
             Request Quote
             <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
@@ -252,7 +241,7 @@ export default function Header() {
                       key={link.href}
                       href={link.href}
                       onClick={() => setIsOpen(false)}
-                      className="text-sm font-medium text-zinc-700 hover:text-amber-500"
+                      className="text-sm font-medium text-zinc-700 hover:text-zinc-900"
                     >
                       {link.name}
                     </Link>
@@ -269,7 +258,7 @@ export default function Header() {
                       key={link.href}
                       href={link.href}
                       onClick={() => setIsOpen(false)}
-                      className="text-sm font-medium text-zinc-700 hover:text-amber-500"
+                      className="text-sm font-medium text-zinc-700 hover:text-zinc-900"
                     >
                       {link.name}
                     </Link>
@@ -286,7 +275,7 @@ export default function Header() {
                       key={link.href}
                       href={link.href}
                       onClick={() => setIsOpen(false)}
-                      className="text-sm font-medium text-zinc-700 hover:text-amber-500"
+                      className="text-sm font-medium text-zinc-700 hover:text-zinc-900"
                     >
                       {link.name}
                     </Link>
@@ -303,7 +292,7 @@ export default function Header() {
                       key={link.href}
                       href={link.href}
                       onClick={() => setIsOpen(false)}
-                      className="text-sm font-medium text-zinc-700 hover:text-amber-500"
+                      className="text-sm font-medium text-zinc-700 hover:text-zinc-900"
                     >
                       {link.name}
                     </Link>
@@ -320,7 +309,7 @@ export default function Header() {
                       key={link.href}
                       href={link.href}
                       onClick={() => setIsOpen(false)}
-                      className="text-sm font-medium text-zinc-700 hover:text-amber-500"
+                      className="text-sm font-medium text-zinc-700 hover:text-zinc-900"
                     >
                       {link.name}
                     </Link>
@@ -332,14 +321,14 @@ export default function Header() {
                 <Link
                   href="/coverage-area"
                   onClick={() => setIsOpen(false)}
-                  className="block text-sm font-semibold text-zinc-800 hover:text-amber-500"
+                  className="block text-sm font-semibold text-zinc-800 hover:text-zinc-900"
                 >
                   Coverage Area
                 </Link>
                 <Link
                   href="/get-a-quote"
                   onClick={() => setIsOpen(false)}
-                  className="mt-4 flex w-full items-center justify-center rounded-sm bg-zinc-900 px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-amber-500 hover:bg-zinc-800"
+                  className="mt-4 flex w-full items-center justify-center rounded-sm bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-300 hover:from-zinc-100 hover:to-zinc-200 border border-zinc-350 px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-950 font-bold shadow-xs"
                 >
                   Request Quote
                   <ArrowRight className="ml-1.5 h-3.5 w-3.5" />

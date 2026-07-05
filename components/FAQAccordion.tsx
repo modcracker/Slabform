@@ -39,7 +39,7 @@ export default function FAQAccordion({ items }: Props) {
               </span>
               <span className="shrink-0 text-zinc-500">
                 {isOpen ? (
-                  <Minus className="h-4 w-4 text-amber-500" />
+                  <Minus className="h-4 w-4 text-zinc-600" />
                 ) : (
                   <Plus className="h-4 w-4 text-zinc-400" />
                 )}

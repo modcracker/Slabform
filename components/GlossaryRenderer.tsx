@@ -53,7 +53,7 @@ export default function GlossaryRenderer() {
             <div key={letter} className="scroll-mt-20">
               {/* Group Header */}
               <div className="sticky top-16 z-10 bg-white/90 backdrop-blur-md border-b border-zinc-200 py-1 mb-4 flex items-center space-x-2">
-                <span className="font-mono text-sm font-bold text-amber-500">{letter}</span>
+                <span className="font-mono text-sm font-bold text-zinc-650">{letter}</span>
                 <span className="h-px bg-zinc-100 flex-1"></span>
               </div>
 
@@ -64,7 +64,7 @@ export default function GlossaryRenderer() {
                     key={idx}
                     className="group border border-zinc-150 p-4 rounded-sm hover:border-zinc-300 hover:bg-zinc-50/10 transition-colors"
                   >
-                    <h3 className="font-sans text-sm font-bold text-zinc-900 group-hover:text-amber-600 transition-colors">
+                    <h3 className="font-sans text-sm font-bold text-zinc-900 group-hover:text-zinc-700 transition-colors">
                       {item.term}
                     </h3>
                     <p className="mt-1.5 text-xs text-zinc-500 leading-relaxed font-semibold">

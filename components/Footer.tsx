@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
+import Logo, { SlabformBlueprint } from '@/components/Logo';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -11,10 +12,14 @@ export default function Footer() {
     <footer id="site-footer" className="relative bg-[#0b0b0e] text-zinc-400 overflow-hidden border-t border-zinc-900">
       
       {/* 2px PREMIUM TOW GRADIENT BAR */}
-      <div className="absolute top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-amber-600 via-yellow-400 to-amber-500 pointer-events-none z-10" />
+      <div className="absolute top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-zinc-500 via-zinc-200 to-zinc-400 pointer-events-none z-10" />
+
+      {/* OVERSIZED BRAND BLUEPRINT WATERMARK */}
+      <SlabformBlueprint className="absolute -right-16 -bottom-16 w-96 h-96 opacity-[0.03] text-zinc-400 pointer-events-none z-0 rotate-12" />
+      <SlabformBlueprint className="absolute -left-20 -top-20 w-80 h-80 opacity-[0.02] text-zinc-450 pointer-events-none z-0 -rotate-12" />
 
       {/* AMBIENT RADIAL LIGHT GLOW */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[70%] h-[320px] bg-[radial-gradient(ellipse_at_top,_rgba(245,191,99,0.055),_transparent_70%)] pointer-events-none z-0" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[70%] h-[320px] bg-[radial-gradient(ellipse_at_top,_rgba(228,228,231,0.035),_transparent_70%)] pointer-events-none z-0" />
       
       {/* SUBTLE GRID PATTERN INSIDE GLOW AREA */}
       <div className="absolute inset-0 opacity-[0.015] bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:32px_32px] pointer-events-none z-0"></div>
@@ -24,7 +29,7 @@ export default function Footer() {
           {/* Column 1: Company */}
           <div className="space-y-4">
             <div className="space-y-1">
-              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-amber-500">I // Slabform</span>
+              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-zinc-450">I // Slabform</span>
               <h3 className="font-sans text-xs font-extrabold uppercase tracking-wider text-zinc-100">Company</h3>
             </div>
             <ul className="space-y-2.5">
@@ -61,7 +66,7 @@ export default function Footer() {
           {/* Column 2: Products */}
           <div className="space-y-4">
             <div className="space-y-1">
-              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-amber-500">II // Catalog</span>
+              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-zinc-450">II // Catalog</span>
               <h3 className="font-sans text-xs font-extrabold uppercase tracking-wider text-zinc-100">Products</h3>
             </div>
             <ul className="space-y-2.5">
@@ -112,7 +117,7 @@ export default function Footer() {
           {/* Column 3: Services */}
           <div className="space-y-4">
             <div className="space-y-1">
-              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-amber-500">III // Solutions</span>
+              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-zinc-450">III // Solutions</span>
               <h3 className="font-sans text-xs font-extrabold uppercase tracking-wider text-zinc-100">Services</h3>
             </div>
             <ul className="space-y-2.5">
@@ -134,7 +139,7 @@ export default function Footer() {
               <li>
                 <Link href="/services/engineering-and-pour-design" className="inline-flex items-center text-xs transition-all duration-200 hover:text-white hover:translate-x-0.5">
                   Engineering & Design
-                  <span className="ml-1.5 px-1 py-0.5 rounded-[2px] text-[8px] leading-none bg-amber-950/60 text-amber-500 font-bold font-mono border border-amber-900/40">P.E. Stamped</span>
+                  <span className="ml-1.5 px-1 py-0.5 rounded-[2px] text-[8px] leading-none bg-zinc-800/80 text-zinc-300 font-bold font-mono border border-zinc-700">P.E. Stamped</span>
                 </Link>
               </li>
               <li>
@@ -153,7 +158,7 @@ export default function Footer() {
           {/* Column 4: Use Cases */}
           <div className="space-y-4">
             <div className="space-y-1">
-              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-amber-500">IV // Applications</span>
+              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-zinc-450">IV // Applications</span>
               <h3 className="font-sans text-xs font-extrabold uppercase tracking-wider text-zinc-100">Use Cases</h3>
             </div>
             <ul className="space-y-2.5">
@@ -193,7 +198,7 @@ export default function Footer() {
           {/* Column 5: Comparisons & Resources */}
           <div className="col-span-2 md:col-span-4 lg:col-span-1 space-y-4">
             <div className="space-y-1">
-              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-amber-500">V // Resources</span>
+              <span className="font-mono text-[9px] font-black uppercase tracking-widest text-zinc-450">V // Resources</span>
               <h3 className="font-sans text-xs font-extrabold uppercase tracking-wider text-zinc-100">Engineering Hub</h3>
             </div>
             <ul className="space-y-2.5">
@@ -243,25 +248,31 @@ export default function Footer() {
         </div>
 
         {/* BOTTOM METRICS BAR WITH COHESIVE BRAND STYLING */}
-        <div className="mt-14 border-t border-zinc-900 pt-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-          <div className="flex flex-col space-y-2.5 text-[11px] max-w-2xl leading-relaxed text-zinc-500">
-            <p className="font-sans">
-              &copy; {currentYear} <strong className="text-zinc-300 font-bold tracking-wide">SLABFORM.com</strong>. All rights reserved. Slabform supplies high-productivity modular shoring components and certified panel systems to national commercial contractors.
-            </p>
-            <div className="flex items-center space-x-3 text-[10px] font-mono tracking-wider uppercase text-zinc-600">
-              <span className="font-semibold text-zinc-500">Service Nodes:</span>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-amber-500 transition-colors flex items-center gap-0.5">
-                LinkedIn <ArrowUpRight className="w-2.5 h-2.5" />
-              </a>
-              <span className="text-zinc-800">|</span>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="hover:text-amber-500 transition-colors flex items-center gap-0.5">
-                YouTube <ArrowUpRight className="w-2.5 h-2.5" />
-              </a>
-              <span className="text-zinc-800">|</span>
-              <span className="text-zinc-500 font-bold flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Region: North America (US/CA)
-              </span>
+        <div className="mt-14 border-t border-zinc-900 pt-8 flex flex-col lg:flex-row lg:items-start lg:justify-between gap-8">
+          <div className="flex flex-col space-y-5 max-w-2xl">
+            {/* Dark Brand Logo Lockup */}
+            <div className="flex items-center">
+              <Logo dark subtitle />
+            </div>
+            <div className="flex flex-col space-y-2.5 text-[11px] leading-relaxed text-zinc-500">
+              <p className="font-sans">
+                &copy; {currentYear} <strong className="text-zinc-300 font-bold tracking-wide">SLABFORM.com</strong>. All rights reserved. Slabform supplies high-productivity modular shoring components and certified panel systems to national commercial contractors.
+              </p>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[10px] font-mono tracking-wider uppercase text-zinc-600">
+                <span className="font-semibold text-zinc-500">Service Nodes:</span>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-zinc-300 transition-colors flex items-center gap-0.5">
+                  LinkedIn <ArrowUpRight className="w-2.5 h-2.5" />
+                </a>
+                <span className="text-zinc-800">|</span>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="hover:text-zinc-300 transition-colors flex items-center gap-0.5">
+                  YouTube <ArrowUpRight className="w-2.5 h-2.5" />
+                </a>
+                <span className="text-zinc-800">|</span>
+                <span className="text-zinc-500 font-bold flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                  Region: North America (US/CA)
+                </span>
+              </div>
             </div>
           </div>
 
@@ -269,7 +280,7 @@ export default function Footer() {
           <div className="shrink-0">
             <Link
               href="/get-a-quote"
-              className="relative inline-flex items-center justify-center rounded-sm bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-500 px-6 py-3 text-xs font-black uppercase tracking-widest text-zinc-950 transition-all duration-300 hover:opacity-95 hover:scale-[1.03] active:scale-95 shadow-[0_0_20px_rgba(245,191,99,0.15)] group"
+              className="relative inline-flex items-center justify-center rounded-sm bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-300 px-6 py-3 text-xs font-black uppercase tracking-widest text-zinc-950 transition-all duration-300 hover:opacity-95 hover:scale-[1.03] active:scale-95 shadow-[0_0_20px_rgba(228,228,231,0.08)] border border-zinc-300/80 group"
             >
               <span className="relative z-10 flex items-center gap-1.5">
                 Get PE Certified Quote
@@ -285,7 +296,7 @@ export default function Footer() {
               href="https://feelize.com/start"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-amber-500 transition-all duration-200"
+              className="hover:text-zinc-300 transition-all duration-200"
             >
               Site by Feelize
             </Link>

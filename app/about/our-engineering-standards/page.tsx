@@ -24,7 +24,7 @@ export default function EngineeringStandardsPage() {
           
           <div className="lg:col-span-8 bg-white border border-zinc-200 rounded-sm p-6 md:p-10 shadow-xs space-y-8">
             <div>
-              <span className="font-mono text-[9px] uppercase tracking-widest text-amber-600 block">Civil Engineering Deck</span>
+              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">Civil Engineering Deck</span>
               <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
                 {page.h1}
               </h1>
@@ -76,7 +76,7 @@ export default function EngineeringStandardsPage() {
 
           <div className="lg:col-span-4 space-y-6">
             <div className="bg-zinc-900 text-white rounded-sm border border-zinc-800 p-6">
-              <span className="font-mono text-[9px] uppercase tracking-widest text-amber-500 block">OSHA COMPLIANCE</span>
+              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-400 block">OSHA COMPLIANCE</span>
               <h3 className="font-sans text-base font-bold text-zinc-100 mt-1 mb-4">Gravity Concrete Pressure</h3>
               <p className="text-xs text-zinc-400 leading-relaxed">
                 Calculations align with ACI 347R-14 layout protocols, incorporating concrete density and construction live-load allowances.
@@ -86,13 +86,13 @@ export default function EngineeringStandardsPage() {
             <div className="bg-white border border-zinc-200 p-6 rounded-sm">
               <h4 className="font-sans text-xs font-bold text-zinc-900 mb-3">Other Corporate Policies</h4>
               <div className="flex flex-col space-y-2">
-                <Link href="/about" className="text-xs text-zinc-600 hover:text-amber-600 underline">
+                <Link href="/about" className="text-xs text-zinc-600 hover:text-zinc-900 underline">
                   Company Identity
                 </Link>
-                <Link href="/about/sustainability" className="text-xs text-zinc-600 hover:text-amber-600 underline">
+                <Link href="/about/sustainability" className="text-xs text-zinc-600 hover:text-zinc-900 underline">
                   Circular Metals & Sustainability
                 </Link>
-                <Link href="/careers" className="text-xs text-zinc-600 hover:text-amber-600 underline">
+                <Link href="/careers" className="text-xs text-zinc-600 hover:text-zinc-900 underline">
                   Careers at Slabform
                 </Link>
               </div>

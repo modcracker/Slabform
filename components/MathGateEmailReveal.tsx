@@ -114,7 +114,7 @@ export default function MathGateEmailReveal() {
 
           <button
             type="submit"
-            className="w-full rounded-sm bg-zinc-900 py-2.5 text-xs font-semibold uppercase tracking-wider text-amber-500 hover:bg-zinc-800 transition-colors"
+            className="w-full rounded-sm bg-zinc-900 py-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-100 hover:bg-zinc-800 transition-colors"
           >
             Verify and Reveal Email
           </button>

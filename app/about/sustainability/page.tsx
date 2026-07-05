@@ -23,7 +23,7 @@ export default function SustainabilityPage() {
           
           <div className="lg:col-span-8 bg-white border border-zinc-200 rounded-sm p-6 md:p-10 shadow-xs space-y-8">
             <div>
-              <span className="font-mono text-[9px] uppercase tracking-widest text-amber-600 block">Environmental Lifecycle Ledger</span>
+              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">Environmental Lifecycle Ledger</span>
               <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
                 {page.h1}
               </h1>
@@ -75,7 +75,7 @@ export default function SustainabilityPage() {
 
           <div className="lg:col-span-4 space-y-6">
             <div className="bg-zinc-900 text-white rounded-sm border border-zinc-800 p-6">
-              <span className="font-mono text-[9px] uppercase tracking-widest text-amber-500 block">RECYCLABLE METALS</span>
+              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-400 block">RECYCLABLE METALS</span>
               <h3 className="font-sans text-base font-bold text-zinc-100 mt-1 mb-4">Circular Lifecycle Design</h3>
               <p className="text-xs text-zinc-400 leading-relaxed">
                 Aluminum frames can be completely smelted and recycled at the end of their 300+ cycle lifespan, retaining over 30% of their initial material value.
@@ -85,13 +85,13 @@ export default function SustainabilityPage() {
             <div className="bg-white border border-zinc-200 p-6 rounded-sm">
               <h4 className="font-sans text-xs font-bold text-zinc-900 mb-3">Other Corporate Policies</h4>
               <div className="flex flex-col space-y-2">
-                <Link href="/about" className="text-xs text-zinc-600 hover:text-amber-600 underline">
+                <Link href="/about" className="text-xs text-zinc-600 hover:text-zinc-900 underline">
                   Company Identity
                 </Link>
-                <Link href="/about/our-engineering-standards" className="text-xs text-zinc-600 hover:text-amber-600 underline">
+                <Link href="/about/our-engineering-standards" className="text-xs text-zinc-600 hover:text-zinc-900 underline">
                   Engineering Standards & Calculations
                 </Link>
-                <Link href="/careers" className="text-xs text-zinc-600 hover:text-amber-600 underline">
+                <Link href="/careers" className="text-xs text-zinc-600 hover:text-zinc-900 underline">
                   Careers at Slabform
                 </Link>
               </div>

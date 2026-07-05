@@ -8,7 +8,7 @@ export default function NotFoundPage() {
       <div className="max-w-md w-full bg-white border border-zinc-200 rounded-sm p-8 text-center shadow-xs space-y-6">
         
         {/* Themed Icon */}
-        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-amber-50 border border-amber-100 text-amber-500">
+        <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-zinc-50 border border-zinc-200 text-zinc-650">
           <HardHat className="h-6 w-6" />
         </div>
 
@@ -29,7 +29,7 @@ export default function NotFoundPage() {
         <div className="flex flex-col gap-2 pt-2">
           <Link
             href="/"
-            className="inline-flex items-center justify-center rounded-sm bg-zinc-950 py-2.5 text-xs font-bold uppercase tracking-wider text-amber-500 hover:bg-zinc-800 transition-colors"
+            className="inline-flex items-center justify-center rounded-sm bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-300 hover:from-zinc-100 hover:to-zinc-200 border border-zinc-350 shadow-xs text-zinc-950 py-2.5 text-xs font-bold uppercase tracking-wider transition-all"
           >
             Return to Core Foundations
             <ArrowRight className="ml-2 h-4 w-4" />

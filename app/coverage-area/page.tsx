@@ -53,11 +53,11 @@ export default function CoverageAreaPage() {
         
         {/* Intro */}
         <div className="max-w-3xl">
-          <span className="font-mono text-[9px] uppercase tracking-widest text-amber-600 block">USA Supply Chain</span>
+          <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">USA Supply Chain</span>
           <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
             {page.h1}
           </h1>
-          <p className="mt-4 text-zinc-650 text-sm leading-relaxed font-semibold">
+          <p className="mt-4 text-zinc-655 text-sm leading-relaxed font-semibold">
             {page.subtitle}
           </p>
         </div>
@@ -71,7 +71,7 @@ export default function CoverageAreaPage() {
             >
               <div>
                 <div className="flex justify-between items-start gap-4">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-sm bg-zinc-900 text-amber-500 shrink-0">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-sm bg-zinc-100 border border-zinc-200 text-zinc-600 shrink-0">
                     <MapPin className="h-5 w-5" />
                   </div>
                   <span className="font-mono text-[10px] uppercase font-bold text-emerald-600 bg-emerald-50 px-2.5 py-1 border border-emerald-100 rounded-sm">
@@ -112,7 +112,7 @@ export default function CoverageAreaPage() {
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
                 {section.list.map((item, idy) => (
                   <li key={idy} className="flex items-start text-xs text-zinc-600">
-                    <CheckCircle className="h-4 w-4 text-amber-500 shrink-0 mr-2 mt-0.5" />
+                    <CheckCircle className="h-4 w-4 text-zinc-500 shrink-0 mr-2 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -124,7 +124,7 @@ export default function CoverageAreaPage() {
         {/* Contact panel */}
         <div className="bg-zinc-900 text-white p-8 rounded-sm lg:grid lg:grid-cols-12 lg:gap-8 items-center border border-zinc-850">
           <div className="lg:col-span-6 space-y-4">
-            <span className="font-mono text-[9px] uppercase tracking-widest text-amber-500">REQUEST ARRIVAL ESTIMATE</span>
+            <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-400">REQUEST ARRIVAL ESTIMATE</span>
             <h3 className="font-sans text-2xl font-bold text-zinc-100">Need immediate dispatch to your jobsite?</h3>
             <p className="text-xs text-zinc-400 leading-relaxed">
               We coordinate flatbeds out of all facilities within 24 hours of CAD layout seal approvals.

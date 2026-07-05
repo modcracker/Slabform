@@ -29,12 +29,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Dynamic pages from PAGES_DB keys
-  const dynamicEntries = Object.keys(PAGES_DB).map((key) => ({
-    url: `${baseUrl}/${key}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: 0.6,
-  }));
+  const dynamicEntries = Object.keys(PAGES_DB)
+    .filter((key) => {
+      // Filter out base folders or specific pages that are already statically included
+      return !staticPaths.includes(`/${key}`);
+    })
+    .map((key) => ({
+      url: `${baseUrl}/${key}`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.6,
+    }));
 
   return [...staticEntries, ...dynamicEntries];
 }

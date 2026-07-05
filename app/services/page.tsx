@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, Drill, Shield, Cpu, Minimize, ClipboardCheck } from 'lucide-react';
 import { PAGES_DB } from '@/lib/content-db';
 
@@ -54,7 +55,7 @@ export default function ServicesHubPage() {
         
         {/* Header intro */}
         <div className="max-w-3xl">
-          <span className="font-mono text-[9px] uppercase tracking-widest text-amber-600 block">Slabform Services Hub</span>
+          <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">Slabform Services Hub</span>
           <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-zinc-950 sm:text-4xl">
             {page.h1}
           </h1>
@@ -73,7 +74,7 @@ export default function ServicesHubPage() {
                 className="rounded-sm border border-zinc-200 bg-white p-6 hover:shadow-md transition-all flex flex-col justify-between"
               >
                 <div>
-                  <div className="flex h-10 w-10 items-center justify-center rounded-sm bg-zinc-900 text-amber-500">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-sm bg-zinc-100 border border-zinc-200 text-zinc-650">
                     <Icon className="h-5 w-5" />
                   </div>
                   <h3 className="mt-4 font-sans text-base font-bold text-zinc-900">
@@ -86,7 +87,7 @@ export default function ServicesHubPage() {
                 <div className="mt-6">
                   <Link
                     href={`/services/${item.slug}`}
-                    className="inline-flex items-center text-xs font-bold text-zinc-900 hover:text-amber-600 uppercase tracking-wider"
+                    className="inline-flex items-center text-xs font-bold text-zinc-900 hover:text-zinc-600 uppercase tracking-wider"
                   >
                     Explore Service Solutions &rarr;
                   </Link>
@@ -100,15 +101,17 @@ export default function ServicesHubPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch pt-6">
           <figure className="group rounded-sm border border-zinc-200 bg-white overflow-hidden p-4 shadow-xs">
             <div className="relative overflow-hidden rounded-sm bg-zinc-50 border border-zinc-150 h-56">
-              <img
+              <Image
                 src="/safety_inspection.jpg"
                 alt="Expert construction safety supervisor performing an inspection on the layout level of slabform modular shoring props and frames"
                 referrerPolicy="no-referrer"
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
               />
             </div>
             <figcaption className="mt-3">
-              <span className="font-mono text-[9px] uppercase tracking-wider text-amber-600 block">Rigorous Safety Checks</span>
+              <span className="font-mono text-[9px] uppercase tracking-wider text-zinc-500 block">Rigorous Safety Checks</span>
               <strong className="text-xs text-zinc-900 block mt-0.5">PE-Certified Inspection Standards</strong>
               <p className="text-[11px] text-zinc-550 leading-normal mt-1">Our on-site field team checks shoring prop extension limits, ledger lengths, and drophead locking plates before starting the pour cycle.</p>
             </figcaption>
@@ -116,15 +119,17 @@ export default function ServicesHubPage() {
 
           <figure className="group rounded-sm border border-zinc-200 bg-white overflow-hidden p-4 shadow-xs">
             <div className="relative overflow-hidden rounded-sm bg-zinc-50 border border-zinc-150 h-56">
-              <img
+              <Image
                 src="/slab_engineering.jpg"
                 alt="Architects office desk showing interactive 3D CAD slab shoring models and blueprint layouts for concrete slabform configurations"
                 referrerPolicy="no-referrer"
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
               />
             </div>
             <figcaption className="mt-3">
-              <span className="font-mono text-[9px] uppercase tracking-wider text-amber-600 block">3D Modeling & Stress Checks</span>
+              <span className="font-mono text-[9px] uppercase tracking-wider text-zinc-500 block">3D Modeling & Stress Checks</span>
               <strong className="text-xs text-zinc-900 block mt-0.5">Custom CAD Laydown Proposals</strong>
               <p className="text-[11px] text-zinc-550 leading-normal mt-1">Send us your floor layouts in PDF or DWG. Engineers verify dead weights and live construction loads to deliver itemized prop coordinates.</p>
             </figcaption>
@@ -138,7 +143,7 @@ export default function ServicesHubPage() {
             We provide peer review support for custom high-rise and apartment layouts, ensuring safety parameters meet structural expectations.
           </p>
           <div className="mt-4">
-            <Link href="/get-a-quote" className="rounded-sm bg-zinc-950 text-amber-500 text-xs px-4 py-2 font-bold uppercase tracking-wider">
+            <Link href="/get-a-quote" className="rounded-sm bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-300 hover:from-zinc-100 hover:to-zinc-200 border border-zinc-350 shadow-xs text-zinc-950 text-xs px-4 py-2.5 font-bold uppercase tracking-wider transition-all">
               Request Layout Partnership
             </Link>
           </div>

@@ -67,7 +67,7 @@ export default function SafetyChecklistRenderer() {
           </div>
           <div className="h-2 w-full bg-zinc-200 rounded-full overflow-hidden">
             <div
-              className="h-full bg-amber-500 transition-all duration-300"
+              className="h-full bg-zinc-600 transition-all duration-300"
               style={{ width: `${progressPercent}%` }}
             ></div>
           </div>
@@ -83,8 +83,8 @@ export default function SafetyChecklistRenderer() {
       </div>
 
       {/* Safety Alert callout */}
-      <div className="flex items-start space-x-3 rounded-sm border border-dashed border-zinc-300 bg-amber-50/20 p-4">
-        <AlertTriangle className="h-5 w-5 text-amber-600 shrink-0 mt-0.5" />
+      <div className="flex items-start space-x-3 rounded-sm border border-dashed border-zinc-300 bg-zinc-50/50 p-4">
+        <AlertTriangle className="h-5 w-5 text-zinc-600 shrink-0 mt-0.5" />
         <p className="text-xs text-zinc-600 leading-relaxed font-semibold">
           <strong>OSHA Compliance Standard 1926.701:</strong> Shoring equipment must be inspected prior to, during,
           and immediately after concrete placement. This checklist is a digital reference tool and does not substitute for

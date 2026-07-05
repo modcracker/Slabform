@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { 
   ArrowRight, 
   Drill, 
@@ -18,6 +19,7 @@ import {
   ChevronRight 
 } from 'lucide-react';
 import { Metadata } from 'next';
+import { LogoMark, SlabformBlueprint } from '@/components/Logo';
 
 export const metadata: Metadata = {
   title: 'Slabform | U.S. Modular Slab Formwork Systems & Shoring Props',
@@ -34,6 +36,9 @@ export const metadata: Metadata = {
     'commercial shoring systems',
     'concrete deck construction'
   ],
+  alternates: {
+    canonical: 'https://slabform.com/',
+  },
   openGraph: {
     title: 'Slabform | High-Productivity Slab Formwork & Shoring Systems',
     description: 'Supplying concrete subcontractors with engineered 6061-T6 aluminum shoring panels, heavy-duty props, and dropheads to achieve fast floor cycles.',
@@ -106,12 +111,12 @@ export default function HomePage() {
       />
 
       {/* GIANT PREMIUM DIRECT DOMAIN FOR SALE BANNER */}
-      <div className="relative w-full h-[320px] bg-gradient-to-r from-amber-500 via-yellow-500 to-amber-600 flex flex-col items-center justify-center text-center px-4 overflow-hidden border-b border-amber-600 shadow-2xl">
+      <div className="relative w-full h-[320px] bg-gradient-to-r from-zinc-200 via-zinc-150 to-zinc-300 flex flex-col items-center justify-center text-center px-4 overflow-hidden border-b border-zinc-300 shadow-2xl">
         <div className="absolute inset-0 opacity-15 bg-[radial-gradient(ellipse_at_center,_white,transparent_80%)] pointer-events-none"></div>
         <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(0,0,0,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(0,0,0,0.06)_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none"></div>
         
         <div className="relative z-10 max-w-4xl space-y-4 px-2">
-          <span className="inline-flex items-center rounded-full bg-zinc-950 px-4 py-1.5 font-mono text-[10px] font-black uppercase tracking-widest text-amber-500 border border-zinc-900/40">
+          <span className="inline-flex items-center rounded-full bg-zinc-950 px-4 py-1.5 font-mono text-[10px] font-black uppercase tracking-widest text-zinc-300 border border-zinc-900/40">
             Premium Corporate Digital Asset Referral
           </span>
           
@@ -128,7 +133,7 @@ export default function HomePage() {
               href="https://www.godaddy.com/en-ca/domainsearch/find?domainToCheck=slabform.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-sm bg-zinc-950 text-[#f7c268] font-mono text-xs font-black uppercase tracking-widest px-10 py-4 hover:bg-zinc-900 hover:text-white transition-all duration-300 shadow-xl border border-zinc-900 hover:scale-[1.02]"
+              className="inline-flex items-center justify-center rounded-sm bg-zinc-950 text-zinc-300 font-mono text-xs font-black uppercase tracking-widest px-10 py-4 hover:bg-zinc-900 hover:text-white transition-all duration-300 shadow-xl border border-zinc-900 hover:scale-[1.02]"
             >
               Acquire on GoDaddy Secure Escrow &rarr;
             </a>
@@ -140,10 +145,13 @@ export default function HomePage() {
       <section className="relative overflow-hidden border-b border-zinc-900 bg-[#070708] text-white py-32 sm:py-40 lg:py-48 animate-fade-in flex items-center min-h-[680px] lg:min-h-[720px]">
         {/* Full-width premium background image with high opacity and contrast to make it the clear focal point */}
         <div className="absolute inset-0 z-0 select-none pointer-events-none overflow-hidden">
-          <img
+          <Image
             src="/hero_slab_formwork.jpg"
             alt="Full width immersive architectural background showing Slabform modular handset panels and high-strength telescopic shoring props on a commercial concrete jobsite"
             referrerPolicy="no-referrer"
+            fill
+            priority
+            sizes="100vw"
             className="w-full h-full object-cover opacity-60 filter contrast-[1.15] brightness-[0.35] scale-100"
           />
           {/* Enhanced rich dark gradients to ensure pristine text readability */}
@@ -151,13 +159,17 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_20%,_#0d0d0f_90%)]"></div>
           {/* Subtle grid pattern overlay for engineering theme */}
           <div className="absolute inset-0 opacity-[0.06] bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:32px_32px]"></div>
+          
+           {/* Brand Blueprint Watermark Layers */}
+          <SlabformBlueprint className="absolute right-0 bottom-0 md:right-12 md:bottom-12 w-[350px] h-[350px] lg:w-[500px] lg:h-[500px] opacity-[0.06] text-zinc-400 pointer-events-none z-0" />
+          <SlabformBlueprint className="absolute -left-20 -top-20 w-[450px] h-[450px] opacity-[0.02] text-zinc-400 pointer-events-none z-0 rotate-12" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">
           <div className="max-w-4xl text-left space-y-8">
             {/* Tagline */}
-            <div className="inline-flex items-center space-x-2 rounded-sm bg-zinc-950/90 px-4 py-2 font-mono text-[10px] font-bold uppercase tracking-widest text-[#f5bf63] border border-zinc-805 backdrop-blur-md">
-              <span className="h-1.5 w-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+            <div className="inline-flex items-center space-x-2 rounded-sm bg-zinc-950/90 px-4 py-2 font-mono text-[10px] font-bold uppercase tracking-widest text-zinc-300 border border-zinc-805 backdrop-blur-md">
+              <span className="h-1.5 w-1.5 rounded-full bg-zinc-400 animate-pulse"></span>
               <span>U.S. Concrete Shoring Engineering &amp; Supply</span>
             </div>
             
@@ -174,11 +186,11 @@ export default function HomePage() {
             {/* Quick metrics badges to replace the lost card content in a clean row */}
             <div className="flex flex-wrap gap-3 pt-2 text-zinc-400 font-mono text-[11px] uppercase tracking-wider">
               <div className="flex items-center gap-1.5 bg-zinc-950/80 px-3 py-1.5 rounded-sm border border-zinc-800/65 backdrop-blur-sm">
-                <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
+                <span className="w-1.5 h-1.5 rounded-full bg-zinc-400" />
                 <span>EN-1065 Class D Spec</span>
               </div>
               <div className="flex items-center gap-1.5 bg-zinc-950/80 px-3 py-1.5 rounded-sm border border-zinc-800/65 backdrop-blur-sm">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#f5bf63]" />
+                <span className="w-1.5 h-1.5 rounded-full bg-zinc-400" />
                 <span>Adjustable Micro-Thread</span>
               </div>
               <div className="flex items-center gap-1.5 bg-zinc-950/80 px-3 py-1.5 rounded-sm border border-zinc-800/65 backdrop-blur-sm">
@@ -190,15 +202,17 @@ export default function HomePage() {
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Link
                 href="/get-a-quote"
-                className="inline-flex items-center justify-center rounded-xs bg-amber-500 px-8 py-4 text-xs font-bold uppercase tracking-widest text-zinc-950 hover:bg-amber-400 transition-all shadow-lg hover:shadow-xl hover:scale-[1.01]"
+                className="group inline-flex items-center justify-center rounded-xs bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-300 hover:from-zinc-100 hover:to-zinc-200 border border-zinc-350 shadow-md px-8 py-4 text-xs font-bold uppercase tracking-widest text-zinc-950 transition-all hover:scale-[1.01]"
               >
+                <LogoMark className="mr-2.5 h-5 w-5 shrink-0 transition-transform duration-300 group-hover:scale-105" primaryColor="text-zinc-950" accentColor="text-zinc-500" />
                 Request P.E. Certified Proposal
-                <ArrowRight className="ml-2 h-4 w-4" />
+                <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
               <Link
                 href="/products"
-                className="inline-flex items-center justify-center rounded-xs border border-zinc-800 bg-zinc-950/80 backdrop-blur-sm px-8 py-4 text-xs font-bold uppercase tracking-widest text-zinc-200 hover:bg-zinc-900 transition-all"
+                className="group inline-flex items-center justify-center rounded-xs border border-zinc-800 bg-zinc-950/80 backdrop-blur-sm px-8 py-4 text-xs font-bold uppercase tracking-widest text-zinc-200 hover:bg-zinc-900 transition-all"
               >
+                <LogoMark className="mr-2 h-4 w-4 shrink-0 transition-transform duration-300 group-hover:rotate-12" primaryColor="text-white" accentColor="text-zinc-400" />
                 Inspect Corporate Catalog
               </Link>
             </div>
@@ -209,19 +223,19 @@ export default function HomePage() {
         <div className="absolute bottom-0 left-0 right-0 z-10 border-t border-zinc-900 bg-[#070708]/95 py-6">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-6 text-zinc-500 font-mono text-[10px] uppercase tracking-widest">
             <span className="flex items-center space-x-2 text-zinc-400 font-bold">
-              <CheckCircle2 className="h-3.5 w-3.5 text-amber-500" />
+              <CheckCircle2 className="h-3.5 w-3.5 text-zinc-400" />
               <span>ACI 347 compliant slab design</span>
             </span>
             <span className="flex items-center space-x-2 text-zinc-400 font-bold">
-              <CheckCircle2 className="h-3.5 w-3.5 text-amber-500" />
+              <CheckCircle2 className="h-3.5 w-3.5 text-zinc-400" />
               <span>EN 1065 certified shoring loads</span>
             </span>
             <span className="flex items-center space-x-2 text-zinc-400 font-bold text-center md:text-left">
-              <CheckCircle2 className="h-3.5 w-3.5 text-amber-500" />
+              <CheckCircle2 className="h-3.5 w-3.5 text-zinc-400" />
               <span>OSHA Subpart Q compliant field tolerances</span>
             </span>
             <span className="flex items-center space-x-2 text-zinc-400 font-bold">
-              <CheckCircle2 className="h-3.5 w-3.5 text-amber-500" />
+              <CheckCircle2 className="h-3.5 w-3.5 text-zinc-400" />
               <span>Certified AWS Structural Welding</span>
             </span>
           </div>
@@ -233,7 +247,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
           
           <div className="max-w-3xl space-y-2">
-            <span className="font-mono text-[9px] uppercase tracking-widest text-[#f5bd63] block">System Engineering</span>
+            <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">System Engineering</span>
             <h2 className="font-sans text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
               B2B Performance Metrics &amp; Operational Gains
             </h2>
@@ -244,8 +258,8 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             <div className="rounded-sm border border-zinc-800 bg-[#131317] p-8 space-y-4 hover:border-zinc-700 transition-all group">
-              <span className="font-mono text-[10px] text-amber-500 font-bold block">01 // STRUCTURAL UNIT</span>
-              <h3 className="font-sans text-xl font-bold text-zinc-100 group-hover:text-amber-500 transition-colors">15.5 kg Handset Decks</h3>
+              <span className="font-mono text-[10px] text-zinc-400 font-bold block">01 // STRUCTURAL UNIT</span>
+              <h3 className="font-sans text-xl font-bold text-zinc-100 group-hover:text-zinc-300 transition-colors">15.5 kg Handset Decks</h3>
               <p className="text-xs text-zinc-400 leading-relaxed font-sans">
                 Lighter yet stronger. Every 150x75cm aluminum formwork panel can be handled entirely by a single carpenter, eliminating costly crawler crane blockouts.
               </p>
@@ -256,8 +270,8 @@ export default function HomePage() {
             </div>
 
             <div className="rounded-sm border border-zinc-800 bg-[#131317] p-8 space-y-4 hover:border-zinc-700 transition-all group">
-              <span className="font-mono text-[10px] text-amber-500 font-bold block">02 // CYCLE OPTIMIZATION</span>
-              <h3 className="font-sans text-xl font-bold text-zinc-100 group-hover:text-amber-500 transition-colors">36-Hour Panel Cycles</h3>
+              <span className="font-mono text-[10px] text-zinc-400 font-bold block">02 // CYCLE OPTIMIZATION</span>
+              <h3 className="font-sans text-xl font-bold text-zinc-100 group-hover:text-zinc-300 transition-colors">36-Hour Panel Cycles</h3>
               <p className="text-xs text-zinc-400 leading-relaxed font-sans">
                 Hammer wedge drophead mechanics allow stripping the structural aluminum frames while leaving shoring props actively loaded under the curing concrete deck.
               </p>
@@ -268,8 +282,8 @@ export default function HomePage() {
             </div>
 
             <div className="rounded-sm border border-zinc-800 bg-[#131317] p-8 space-y-4 hover:border-zinc-700 transition-all group">
-              <span className="font-mono text-[10px] text-amber-500 font-bold block">03 // STRUCTURAL SAFETY</span>
-              <h3 className="font-sans text-xl font-bold text-zinc-100 group-hover:text-amber-500 transition-colors">EN 1065 Prop Standard</h3>
+              <span className="font-mono text-[10px] text-zinc-400 font-bold block">03 // STRUCTURAL SAFETY</span>
+              <h3 className="font-sans text-xl font-bold text-zinc-100 group-hover:text-zinc-300 transition-colors">EN 1065 Prop Standard</h3>
               <p className="text-xs text-zinc-400 leading-relaxed font-sans">
                 Heavy duty outer cores certified to Class D and E profiles. Double clearance features design incorporates a built-in 10cm hand guard to keep personnel safe.
               </p>
@@ -280,8 +294,8 @@ export default function HomePage() {
             </div>
 
             <div className="rounded-sm border border-zinc-800 bg-[#131317] p-8 space-y-4 hover:border-zinc-700 transition-all group">
-              <span className="font-mono text-[10px] text-amber-500/80 font-bold block">04 // STAMPED SERVICE</span>
-              <h3 className="font-sans text-xl font-bold text-zinc-100 group-hover:text-amber-500 transition-colors">Licensed P.E. Seals</h3>
+              <span className="font-mono text-[10px] text-zinc-400 font-bold block">04 // STAMPED SERVICE</span>
+              <h3 className="font-sans text-xl font-bold text-zinc-100 group-hover:text-zinc-300 transition-colors">Licensed P.E. Seals</h3>
               <p className="text-xs text-zinc-400 leading-relaxed font-sans">
                 We do not deal in approximations. Every engineered formwork lease layout is fully calculated using modern CAD software and stamp-certified for local building code audits.
               </p>
@@ -295,7 +309,7 @@ export default function HomePage() {
           {/* Quick link to the newly built calculator */}
           <div className="bg-[#131317] border border-zinc-800 p-6 rounded-sm flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="space-y-1 text-center md:text-left">
-              <span className="inline-flex items-center space-x-1 px-2.5 py-0.5 rounded-sm bg-amber-950/80 border border-amber-900/35 text-[9px] text-[#f5bf63] font-mono font-bold uppercase">
+              <span className="inline-flex items-center space-x-1 px-2.5 py-0.5 rounded-sm bg-zinc-800/80 border border-zinc-700 text-[9px] text-zinc-350 font-mono font-bold uppercase">
                 Interactive Engineering Utility
               </span>
               <h4 className="font-sans font-bold text-zinc-100 text-sm md:text-base">
@@ -307,7 +321,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/resources/slab-formwork-calculator"
-              className="rounded-xs bg-[#f4a132] text-zinc-950 hover:bg-[#fab75a] transition-colors font-mono uppercase font-black tracking-widest text-[11px] px-8 py-3.5 shrink-0"
+              className="rounded-xs bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-300 hover:from-zinc-100 hover:to-zinc-200 border border-zinc-350 text-zinc-950 font-mono uppercase font-black tracking-widest text-[11px] px-8 py-3.5 shrink-0"
             >
               Open Spacing Calculator
             </Link>
@@ -334,11 +348,11 @@ export default function HomePage() {
               </p>
               
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 pt-4">
-                <div className="border-l-2 border-amber-500 pl-4 space-y-1">
+                <div className="border-l-2 border-zinc-400 pl-4 space-y-1">
                   <h4 className="font-mono text-xs font-bold text-zinc-200 uppercase">Maximize Turn Rates</h4>
                   <p className="text-[11px] text-zinc-400 leading-relaxed font-sans font-semibold">Assemble upper structural decks utilizing identical handset frames from below. Drastically lowers purchase costs.</p>
                 </div>
-                <div className="border-l-2 border-amber-500 pl-4 space-y-1">
+                <div className="border-l-2 border-zinc-400 pl-4 space-y-1">
                   <h4 className="font-mono text-xs font-bold text-zinc-200 uppercase">Minimal Hook Dependence</h4>
                   <p className="text-[11px] text-zinc-400 leading-relaxed font-sans font-semibold">Panels are manually passed upwards through designated modular drop-wells, bypassing crawler cranes.</p>
                 </div>
@@ -359,7 +373,7 @@ export default function HomePage() {
                     <div className="space-y-0.5">
                       <div className="flex justify-between items-center">
                         <span className="text-xs font-bold text-zinc-200">First 0 - 12 Hours: Fresh Mix</span>
-                        <span className="font-mono text-[9px] text-[#e7a33e] uppercase bg-amber-950/40 px-1.5 py-0.5 border border-amber-900 rounded-sm">Fluid Matrix</span>
+                        <span className="font-mono text-[9px] text-zinc-300 uppercase bg-zinc-800/80 px-1.5 py-0.5 border border-zinc-700 rounded-sm">Fluid Matrix</span>
                       </div>
                       <p className="text-[10px] text-zinc-400 leading-normal">
                         Concrete is highly fluid. Formwork frames and telescopic post shores carry 100% of weight. Absolutely no early adjustments or stripping permitted.
@@ -430,10 +444,10 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8 space-y-12">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between border-b border-zinc-900 pb-6 mb-4">
           <div>
-            <span className="font-mono text-[9px] uppercase tracking-widest text-amber-500 block">SYSTEM SHOWCASE</span>
+            <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-400 block">SYSTEM SHOWCASE</span>
             <h2 className="font-sans text-3xl font-extrabold tracking-tight text-white mt-1">Modular B2B Slabforming Solutions</h2>
           </div>
-          <Link href="/products" className="mt-4 md:mt-0 text-xs font-bold text-amber-500 hover:text-amber-400 flex items-center group uppercase tracking-widest">
+          <Link href="/products" className="mt-4 md:mt-0 text-xs font-bold text-zinc-400 hover:text-zinc-300 flex items-center group uppercase tracking-widest">
             Inspect Full Component Matrix <ArrowRight className="ml-1.5 h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>
@@ -442,17 +456,24 @@ export default function HomePage() {
           
           <div className="rounded-sm border border-zinc-800 bg-[#121215] overflow-hidden flex flex-col justify-between p-4.5 space-y-4">
             <div className="space-y-3">
-              <div className="relative h-44 rounded-xs overflow-hidden border border-zinc-800 bg-[#1e1e24]">
-                <img
+              <div className="relative h-44 rounded-xs overflow-hidden border border-zinc-800 bg-[#1e1e24] group">
+                {/* Floating Genuine Stamp Over Photo Frame */}
+                <div className="absolute top-2.5 left-2.5 z-10 flex items-center space-x-1 rounded-[2px] bg-zinc-950/90 px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-widest text-zinc-300 border border-zinc-800 backdrop-blur-md">
+                  <LogoMark className="h-3 w-3" primaryColor="text-white" accentColor="text-zinc-400" />
+                  <span>SLABFORM® GENUINE</span>
+                </div>
+                <Image
                   src="/panel_product_detail.jpg"
                   alt="Precision handset slab formwork panel product components showing extruded outer frames"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               <div className="flex justify-between items-center">
                 <h3 className="font-sans text-lg font-bold text-zinc-100">Handset Panels</h3>
-                <span className="font-mono text-[9px] text-[#e7a33e] uppercase bg-amber-955/40 px-1.5 py-0.5 border border-amber-950 rounded-sm font-bold">Premium 6061-T6</span>
+                <span className="font-mono text-[9px] text-zinc-300 uppercase bg-zinc-800/80 px-1.5 py-0.5 border border-zinc-700 rounded-sm font-bold">Premium 6061-T6</span>
               </div>
               <p className="text-xs text-zinc-400 leading-relaxed font-sans">
                 Extruded aluminum framing structures engineered with precision cross-members and integrated continuous edge grooves. Includes heavy phenolic sheet layers to ensure smooth concrete surfaces.
@@ -460,7 +481,7 @@ export default function HomePage() {
             </div>
             <div className="pt-4 border-t border-zinc-850 flex items-center justify-between">
               <span className="font-mono text-[9px] text-zinc-500 uppercase">Item ID: AL-1575</span>
-              <Link href="/products/aluminum-slab-formwork-panels" className="text-xs font-bold uppercase tracking-widest text-amber-500 hover:text-amber-400 inline-flex items-center">
+              <Link href="/products/aluminum-slab-formwork-panels" className="text-xs font-bold uppercase tracking-widest text-zinc-400 hover:text-zinc-300 inline-flex items-center">
                 Detail View <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
               </Link>
             </div>
@@ -468,17 +489,24 @@ export default function HomePage() {
 
           <div className="rounded-sm border border-zinc-800 bg-[#121215] overflow-hidden flex flex-col justify-between p-4.5 space-y-4">
             <div className="space-y-3">
-              <div className="relative h-44 rounded-xs overflow-hidden border border-zinc-800 bg-[#1e1e24]">
-                <img
+              <div className="relative h-44 rounded-xs overflow-hidden border border-zinc-800 bg-[#1e1e24] group">
+                {/* Floating Genuine Stamp Over Photo Frame */}
+                <div className="absolute top-2.5 left-2.5 z-10 flex items-center space-x-1 rounded-[2px] bg-zinc-950/90 px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-widest text-zinc-300 border border-zinc-800 backdrop-blur-md">
+                  <LogoMark className="h-3 w-3" primaryColor="text-white" accentColor="text-zinc-400" />
+                  <span>SLABFORM® GENUINE</span>
+                </div>
+                <Image
                   src="/shoring_prop.jpg"
                   alt="Certified telescopic steel props with precision adjusting pin systems"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               <div className="flex justify-between items-center">
                 <h3 className="font-sans text-lg font-bold text-zinc-100">Post Shores</h3>
-                <span className="font-mono text-[9px] text-[#e7a33e] uppercase bg-amber-955/40 px-1.5 py-0.5 border border-amber-950 rounded-sm font-bold">EN 1065 D</span>
+                <span className="font-mono text-[9px] text-zinc-300 uppercase bg-zinc-800/80 px-1.5 py-0.5 border border-zinc-700 rounded-sm font-bold">EN 1065 D</span>
               </div>
               <p className="text-xs text-zinc-400 leading-relaxed font-sans font-normal">
                 Adjustable telescoping heavy-duty props constructed from structural grade steel. Delivers reliable, certified safety margins to carry standard 8-inch, 12-inch, and thick 24-inch concrete podium decks safely.
@@ -486,7 +514,7 @@ export default function HomePage() {
             </div>
             <div className="pt-4 border-t border-zinc-850 flex items-center justify-between">
               <span className="font-mono text-[9px] text-zinc-500 uppercase">Item ID: DP-350S</span>
-              <Link href="/products/shoring-props" className="text-xs font-bold uppercase tracking-widest text-amber-500 hover:text-amber-400 inline-flex items-center">
+              <Link href="/products/shoring-props" className="text-xs font-bold uppercase tracking-widest text-zinc-400 hover:text-zinc-300 inline-flex items-center">
                 Detail View <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
               </Link>
             </div>
@@ -494,17 +522,24 @@ export default function HomePage() {
 
           <div className="rounded-sm border border-zinc-800 bg-[#121215] overflow-hidden flex flex-col justify-between p-4.5 space-y-4">
             <div className="space-y-3">
-              <div className="relative h-44 rounded-xs overflow-hidden border border-zinc-800 bg-[#1e1e24]">
-                <img
+              <div className="relative h-44 rounded-xs overflow-hidden border border-zinc-800 bg-[#1e1e24] group">
+                {/* Floating Genuine Stamp Over Photo Frame */}
+                <div className="absolute top-2.5 left-2.5 z-10 flex items-center space-x-1 rounded-[2px] bg-zinc-950/90 px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-widest text-zinc-300 border border-zinc-800 backdrop-blur-md">
+                  <LogoMark className="h-3 w-3" primaryColor="text-white" accentColor="text-zinc-400" />
+                  <span>SLABFORM® GENUINE</span>
+                </div>
+                <Image
                   src="/drophead_detail.jpg"
                   alt="Close-up of Slabform fast release early stripping drophead component showing secure dual support pins"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover pb-0.5"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="w-full h-full object-cover pb-0.5 transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               <div className="flex justify-between items-center">
                 <h3 className="font-sans text-lg font-bold text-zinc-100">Dropheads</h3>
-                <span className="font-mono text-[9px] text-[#e7a33e] uppercase bg-amber-955/40 px-1.5 py-0.5 border border-amber-950 rounded-sm font-bold">Stripping Wedge</span>
+                <span className="font-mono text-[9px] text-zinc-300 uppercase bg-zinc-800/80 px-1.5 py-0.5 border border-zinc-700 rounded-sm font-bold">Stripping Wedge</span>
               </div>
               <p className="text-xs text-zinc-400 leading-relaxed font-sans font-normal font-semibold">
                 Quick-release strike units. Formwork frames drop smoothly with a simple hammer-blow on the heavy-gauge release plate, keeping structural shores load-bearing underneath curing elements.
@@ -512,7 +547,7 @@ export default function HomePage() {
             </div>
             <div className="pt-4 border-t border-zinc-850 flex items-center justify-between">
               <span className="font-mono text-[9px] text-zinc-500 uppercase">Item ID: DH-60MR</span>
-              <Link href="/products/dropheads-and-prop-heads" className="text-xs font-bold uppercase tracking-widest text-[#f5bf63] hover:text-amber-400 inline-flex items-center">
+              <Link href="/products/dropheads-and-prop-heads" className="text-xs font-bold uppercase tracking-widest text-zinc-400 hover:text-zinc-300 inline-flex items-center">
                 Detail View <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
               </Link>
             </div>
@@ -526,7 +561,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
           
           <div className="text-center max-w-2xl mx-auto space-y-2">
-            <span className="font-mono text-[9px] uppercase tracking-widest text-[#f3ad42] block">Methodology Analysis</span>
+            <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 block">Methodology Analysis</span>
             <h2 className="font-sans text-3xl font-extrabold tracking-tight text-white mb-1.5">
               Slabform Modular vs. Traditional Wood Framing
             </h2>
@@ -540,7 +575,7 @@ export default function HomePage() {
               <thead>
                 <tr className="border-b border-zinc-800 bg-[#121215]/80 font-mono text-[9px] uppercase tracking-widest text-zinc-400 font-bold">
                   <th className="p-4 md:p-5 font-bold">Metric</th>
-                  <th className="p-4 md:p-5 font-bold text-amber-500 font-bold">Slabform Modular System</th>
+                  <th className="p-4 md:p-5 font-bold text-zinc-300 font-bold">Slabform Modular System</th>
                   <th className="p-4 md:p-5 font-bold">Traditional Jobsite Timber Framing</th>
                 </tr>
               </thead>
@@ -585,7 +620,7 @@ export default function HomePage() {
           
           <div className="flex flex-col md:flex-row md:items-end md:justify-between">
             <div>
-              <span className="font-mono text-[9px] uppercase tracking-widest text-amber-500 block">Active USA Projects</span>
+              <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-400 block">Active USA Projects</span>
               <h2 className="font-sans text-3xl font-extrabold tracking-tight text-white mt-1">Slabform Deployment Logs</h2>
             </div>
             <p className="mt-2 md:mt-0 text-xs sm:text-xs text-zinc-400 max-w-md font-sans leading-normal">
@@ -597,17 +632,24 @@ export default function HomePage() {
             
             <div className="group rounded-sm border border-zinc-800 bg-[#101013] overflow-hidden p-5 space-y-4 hover:border-zinc-700 transition-all">
               <div className="relative h-48 rounded-xs overflow-hidden border border-zinc-800 bg-zinc-900">
-                <img
+                {/* Floating Genuine Stamp Over Photo Frame */}
+                <div className="absolute top-2.5 left-2.5 z-10 flex items-center space-x-1 rounded-[2px] bg-zinc-950/90 px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-widest text-zinc-300 border border-zinc-800 backdrop-blur-md">
+                  <LogoMark className="h-3 w-3" primaryColor="text-white" accentColor="text-zinc-400" />
+                  <span>SLABFORM® CASE</span>
+                </div>
+                <Image
                   src="/construction_climb.jpg"
                   alt="High rise building with active Slabform concrete frames on upper deck"
                   referrerPolicy="no-referrer"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
                 />
               </div>
               <div className="space-y-1">
                 <div className="flex justify-between text-[9px] font-mono text-zinc-500 uppercase tracking-widest">
                   <span>Commercial Sector</span>
-                  <span className="text-[#f4a132] font-bold">120K SQ. FT.</span>
+                  <span className="text-zinc-400 font-bold">120K SQ. FT.</span>
                 </div>
                 <h3 className="font-sans text-base font-bold text-zinc-100">The Heights Plaza &mdash; Denver, CO</h3>
                 <p className="text-xs text-zinc-400 leading-relaxed font-sans">
@@ -618,17 +660,24 @@ export default function HomePage() {
 
             <div className="group rounded-sm border border-zinc-800 bg-[#101013] overflow-hidden p-5 space-y-4 hover:border-zinc-700 transition-all">
               <div className="relative h-48 rounded-xs overflow-hidden border border-zinc-800 bg-zinc-900">
-                <img
+                {/* Floating Genuine Stamp Over Photo Frame */}
+                <div className="absolute top-2.5 left-2.5 z-10 flex items-center space-x-1 rounded-[2px] bg-zinc-950/90 px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-widest text-zinc-300 border border-zinc-800 backdrop-blur-md">
+                  <LogoMark className="h-3 w-3" primaryColor="text-white" accentColor="text-zinc-400" />
+                  <span>SLABFORM® CASE</span>
+                </div>
+                <Image
                   src="/parking_shoring.jpg"
                   alt="Parking garage deck installation with systematic steel post shoring layout"
                   referrerPolicy="no-referrer"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
                 />
               </div>
               <div className="space-y-1">
                 <div className="flex justify-between text-[9px] font-mono text-zinc-500 uppercase tracking-widest">
                   <span>Infrastructure</span>
-                  <span className="text-[#f4a132] font-bold font-bold">85K SQ. FT.</span>
+                  <span className="text-zinc-400 font-bold">85K SQ. FT.</span>
                 </div>
                 <h3 className="font-sans text-base font-bold text-zinc-100">Airport PT Parking &mdash; Austin, TX</h3>
                 <p className="text-xs text-zinc-400 leading-relaxed font-sans">
@@ -639,17 +688,24 @@ export default function HomePage() {
 
             <div className="group rounded-sm border border-zinc-800 bg-[#101013] overflow-hidden p-5 space-y-4 hover:border-zinc-750 transition-all">
               <div className="relative h-48 rounded-xs overflow-hidden border border-zinc-800 bg-zinc-900">
-                <img
+                {/* Floating Genuine Stamp Over Photo Frame */}
+                <div className="absolute top-2.5 left-2.5 z-10 flex items-center space-x-1 rounded-[2px] bg-zinc-950/90 px-2 py-1 font-mono text-[8px] font-bold uppercase tracking-widest text-zinc-300 border border-zinc-800 backdrop-blur-md">
+                  <LogoMark className="h-3 w-3" primaryColor="text-white" accentColor="text-zinc-400" />
+                  <span>SLABFORM® CASE</span>
+                </div>
+                <Image
                   src="/industrial_floor.jpg"
                   alt="Highly flat polished industrial concrete floor with steel joints"
                   referrerPolicy="no-referrer"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
                 />
               </div>
               <div className="space-y-1">
                 <div className="flex justify-between text-[9px] font-mono text-zinc-500 uppercase tracking-widest">
                   <span>Logistics Deck</span>
-                  <span className="text-[#f4a132] font-bold font-bold">150K SQ. FT.</span>
+                  <span className="text-zinc-400 font-bold">150K SQ. FT.</span>
                 </div>
                 <h3 className="font-sans text-base font-bold text-zinc-100">Apex Terminal &mdash; Savannah, GA</h3>
                 <p className="text-xs text-zinc-400 leading-relaxed font-sans">
@@ -666,10 +722,10 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
         <div className="lg:grid lg:grid-cols-12 lg:gap-16 items-center bg-[#131317] border border-zinc-800 rounded-sm p-8 md:p-14 shadow-2xl relative overflow-hidden font-semibold">
           {/* Subtle architectural background detail */}
-          <div className="absolute inset-0 opacity-[0.02] bg-[linear-gradient(to_right,#e7a33e_1px,transparent_1px),linear-gradient(to_bottom,#e7a33e_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
+          <div className="absolute inset-0 opacity-[0.025] bg-[linear-gradient(to_right,rgba(160,160,160,0.15)_1px,transparent_1px),linear-gradient(to_bottom,rgba(160,160,160,0.15)_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
 
           <div className="lg:col-span-7 space-y-6 relative z-10 text-left">
-            <span className="font-mono text-[9px] uppercase tracking-widest text-[#f0aa40] font-black block">National Estimation Desk</span>
+            <span className="font-mono text-[9px] uppercase tracking-widest text-zinc-500 font-black block">National Estimation Desk</span>
             <h2 className="font-sans text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-2 leading-tight">
               Get an accurate P.E. stamped shoring plan for your next pour.
             </h2>
@@ -679,15 +735,15 @@ export default function HomePage() {
             
             <div className="space-y-3.5 pt-2">
               <div className="flex items-start space-x-3 text-xs text-zinc-400">
-                <span className="h-5 w-5 shrink-0 rounded-xs bg-amber-500/10 text-[#f3ad42] font-mono font-bold flex items-center justify-center text-[10px] border border-amber-900/35">1</span>
+                <span className="h-5 w-5 shrink-0 rounded-xs bg-zinc-800 text-zinc-300 font-mono font-bold flex items-center justify-center text-[10px] border border-zinc-700">1</span>
                 <span><strong>Architectural Review</strong> &bull; Mail your .pdf blueprints or .dwg files directly to our estimation team on the request page.</span>
               </div>
               <div className="flex items-start space-x-3 text-xs text-zinc-400">
-                <span className="h-5 w-5 shrink-0 rounded-xs bg-amber-500/10 text-[#f3ad42] font-mono font-bold flex items-center justify-center text-[10px] border border-amber-900/35">2</span>
+                <span className="h-5 w-5 shrink-0 rounded-xs bg-zinc-800 text-zinc-300 font-mono font-bold flex items-center justify-center text-[10px] border border-zinc-700">2</span>
                 <span><strong>Load Sizing Checks</strong> &bull; Computing real dead-weight pressures and OSHA worker live weight multipliers.</span>
               </div>
               <div className="flex items-start space-x-3 text-xs text-zinc-400 justify-start">
-                <span className="h-5 w-5 shrink-0 rounded-xs bg-amber-500/10 text-[#f3ad42] font-mono font-bold flex items-center justify-center text-[10px] border border-amber-900/35">3</span>
+                <span className="h-5 w-5 shrink-0 rounded-xs bg-zinc-800 text-zinc-300 font-mono font-bold flex items-center justify-center text-[10px] border border-zinc-700">3</span>
                 <span><strong>Certified Deliverable dispatch</strong> &bull; Receive precise itemized lists including aluminum handset panels counts, weight outlines, and rental logistics budgets.</span>
               </div>
             </div>
@@ -695,7 +751,7 @@ export default function HomePage() {
             <div className="pt-4 flex flex-col sm:flex-row gap-4">
               <Link
                 href="/get-a-quote"
-                className="inline-flex items-center justify-center rounded-xs bg-amber-500 hover:bg-amber-400 transition-colors font-mono uppercase font-black tracking-widest text-[11px] text-zinc-950 px-8 py-4 shadow-lg text-center font-bold"
+                className="inline-flex items-center justify-center rounded-xs bg-gradient-to-r from-zinc-200 via-zinc-100 to-zinc-300 hover:from-zinc-100 hover:to-zinc-200 border border-zinc-350 text-zinc-950 transition-colors font-mono uppercase font-black tracking-widest text-[11px] px-8 py-4 shadow-md text-center font-bold"
               >
                 Go to Quote Desk
                 <ArrowRight className="ml-2 h-4 w-4" />
@@ -716,10 +772,12 @@ export default function HomePage() {
                 <span>VERIFIED</span>
               </div>
               <div className="relative h-48 rounded-xs overflow-hidden border border-zinc-800 mb-4 bg-zinc-900">
-                <img
+                <Image
                   src="/panel_product_detail.jpg"
                   alt="Floor engineering layout detailing panels and safety shore prop coordinates"
                   referrerPolicy="no-referrer"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   className="w-full h-full object-cover rounded-xs"
                 />
               </div>
